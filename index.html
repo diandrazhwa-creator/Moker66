@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نظام الفواتير الفاخر</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="luxury-header">
+        <h1>إدارة الفواتير</h1>
+        <nav>
+            <button id="btn-create" class="nav-btn active">إنشاء فاتورة</button>
+            <button id="btn-history" class="nav-btn">سجل المعاملات</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="sec-create" class="glass-panel">
+            <form id="invoice-form">
+                <div class="table-headers">
+                    <span>اسم المنتج</span>
+                    <span>الكمية</span>
+                    <span>السعر</span>
+                </div>
+                
+                <div id="items-container">
+                    </div>
+
+                <div class="actions">
+                    <button type="button" id="btn-add-more" class="gold-btn-outline">إضافة المزيد ➕</button>
+                </div>
+
+                <div class="total-section">
+                    <label>المجموع النهائي:</label>
+                    <input type="text" id="total-val" readonly value="0 ج.م">
+                </div>
+
+                <button type="submit" id="btn-submit" class="submit-btn">حفظ وإرسال الفاتورة</button>
+            </form>
+        </section>
+
+        <section id="sec-history" class="glass-panel hidden">
+            <h2 class="section-title">الفواتير السابقة</h2>
+            <div id="history-container">
+                </div>
+        </section>
+    </main>
+
+    <footer>
+        <p class="developer-credit">Developer By Hattan</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
