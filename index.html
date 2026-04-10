@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>نظام الفواتير الفاخر</title>
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
@@ -21,9 +21,9 @@
         <section id="sec-create" class="glass-panel">
             <form id="invoice-form">
                 <div class="table-headers">
-                    <span>اسم المنتج</span>
-                    <span>الكمية</span>
-                    <span>السعر</span>
+                    <span class="col-name">المنتج</span>
+                    <span class="col-qty">الكمية</span>
+                    <span class="col-price">السعر</span>
                 </div>
                 
                 <div id="items-container">
@@ -34,7 +34,7 @@
                 </div>
 
                 <div class="total-section">
-                    <label>المجموع النهائي:</label>
+                    <label>المجموع:</label>
                     <input type="text" id="total-val" readonly value="0 ج.م">
                 </div>
 
